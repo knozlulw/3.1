@@ -1,0 +1,43 @@
+
+import random
+
+# 4. Arvude ruudud vahemikus 10 kuni 20
+print("4. ÜLESANNE")
+for i in range(10, 21):
+    print(f"{i}^2 = {i**2}")
+
+# 8.
+print("\n8. ÜLESANNE")
+toll = 1
+while toll <= 20:
+    print(f"{toll} toll = {toll * 2.5} cm")
+    toll += 1
+
+# 17. Kasutaja määratud arvu korrutustabel (1-9)
+print("\n17. ÜLESANNE")
+arv = int(input("Sisesta arv korrutustabeli jaoks: "))
+for i in range(1, 10):
+    print(f"{arv}*{i}={arv*i}")
+
+# 28. Mini-loterii
+print("\n28. ÜLESANNE")
+salajane = random.randint(1, 10)
+katsed = 0
+while True:
+    pakkumine = int(input("Arva arv (1-10): "))
+    katsed += 1
+    if pakkumine == salajane:
+        print(f"Õige! Arvasid ära {katsed} katsega.")
+        break
+    elif pakkumine < salajane:
+        print("Suurem!")
+    else:
+        print("Väiksem!")
+
+# 31. Spongi Bobi kotletid
+print("\n31. ÜLESANNE")
+K = int(input("Mitu kotletti kokku (K): "))
+M = int(input("Mitu kotletti mahub pannile (M): "))
+tais_panne = K // M
+jaak = K % M
+print(f"Täis panne: {tais_panne}, viimasele pannile jääb: {jaak}")
